@@ -17,10 +17,3 @@
 ## Things I noticed
 - No Carting legs are longer than 500 km.
 - For some legs, the segment sum and the running total differ, mainly for estimated time.
-
-## Questions to practise
-- Why maximum and not sum?
-- Why total hours and not ratio?
-- Why median and not average?
-- Why did you keep negative values?
-- What would you do next with more data?
