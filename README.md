@@ -57,7 +57,7 @@ I compared the actual travel time with the estimated time from OSRM (a map routi
 | Raw rows | 144,867 | |
 | Duplicate rows | 0 | Nothing removed |
 | Missing values in required columns | Nothing to fix | Kept as it is. |
-| Negative segment actual time | 21 rows | Kept. |
+| Negative segment actual time | 21 rows | Kept. Reason below. |
 | Zero segment actual time | 1,952 rows | Kept. Same reason. |
 | Zero segment estimated time | 2,347 rows | Kept. Same reason. |
 | Spaces and hidden characters in centre names | Checked | Applied Trim and Clean |
